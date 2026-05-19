@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Servidor Express</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/acerca">Acerca</a>
+            <a href="/contacto">Contacto</a>
+            <a href="/api/productos">API Productos</a>
+            <a href="/api/cursos">API Cursos</a>
+            <a href="/api/docentes">API Docentes</a>
+        </nav>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Formulario de contacto</h2>
+            <form action="/contacto" method="POST">
+                <label for="nombre">Nombre: </label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+                
+                <label for="correo">Correo: </label>
+                <input type="email" id="correo" name="correo" placeholder="Ingrese su correo" required>
+                
+                <label for="mensaje">Mensaje: </label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escriba su mensaje" required></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
